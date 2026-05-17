@@ -1,0 +1,2 @@
+# smartmanual-app
+smartmanual-app
